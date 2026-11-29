@@ -1,6 +1,16 @@
 {
   "wallpaperPath": "/usr/share/zirconium/skel/Pictures/Wallpapers/Trans Flag Sunset at Riis Beach.png",
   "weatherLocation": "",
+  "desktopWidgetInstancePositions": {
+    "lock_clock": {
+      "_synced": {
+        "x": 0,
+        "y": -0.09733170377994012,
+        "anchorX": "center",
+        "anchorY": "center"
+      }
+    }
+  },
   "dockPins": {
     "dock": []
   },
