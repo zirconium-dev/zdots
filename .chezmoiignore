@@ -1,2 +1,4 @@
 system
 LICENSE
+.cache/DankMaterialShell
+.cache/DankMaterialShell/**
