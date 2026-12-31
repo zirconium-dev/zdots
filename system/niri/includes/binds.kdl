@@ -139,10 +139,10 @@ binds {
  
     Mod+W { toggle-column-tabbed-display; }
  
-    Print hotkey-overlay-title=null { spawn "dms" "ipc" "call" "niri" "screenshot"; }
+    Print hotkey-overlay-title=null { spawn "dms" "screenshot" "draw"; }
     Ctrl+Print { spawn "dms" "ipc" "call" "niri" "screenshotScreen"; }
     Alt+Print { spawn "dms" "ipc" "call" "niri" "screenshotWindow"; }
-    Mod+Shift+S hotkey-overlay-title="Take a Screenshot" { spawn "dms" "ipc" "call" "niri" "screenshot"; }
+    Mod+Shift+S hotkey-overlay-title="Take a Screenshot" { spawn "dms" "screenshot" "draw" }
 
     Mod+Print hotkey-overlay-title="Read contents of screen" { spawn "zocr" "screenshot"; }
     Mod+Alt+Shift+S hotkey-overlay-title="Read contents of screen" { spawn "zocr" "screenshot"; }
